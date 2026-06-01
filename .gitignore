@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Pipeline input — raw scanned pages and manually added cover art
+images/
+cover_images/
+data/scans/
+
+# Pipeline output — generated artifacts
+data/fakebook.db
+data/books.json
+data/songs.json
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Node (app/ has its own .gitignore, but cover bases at root too)
+app/node_modules/
+app/dist/
