@@ -19,6 +19,7 @@ data/songs.json
 
 # Claude Code local settings
 .claude/settings.local.json
+.claude/settings.json
 
 # Node (app/ has its own .gitignore, but cover bases at root too)
 app/node_modules/
