@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="10" fill="#0F172A"/>
+
+  <!-- F -->
+  <text x="27" y="40"
+        font-size="34"
+        font-weight="600"
+        fill="#FFFFFF"
+        font-family="Inter, Helvetica, Arial, sans-serif">
+    F
+  </text>
+
+  <!-- Flat symbol (tightened placement) -->
+  <text x="38" y="36"
+        font-size="28"
+        font-weight="600"
+        fill="#FFFFFF"
+        font-family="Inter, Helvetica, Arial, sans-serif">
+    ♭
+  </text>
+</svg>

@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "title": "Just Standards",
+    "short_name": "JS",
+    "image": "JS.jpeg",
+    "updated_at": null
+  },
+  {
+    "id": 2,
+    "title": "Ultimate Jazz Fakebook",
+    "short_name": "UJF",
+    "image": "UJF.jpeg",
+    "updated_at": null
+  },
+  {
+    "id": 3,
+    "title": "Real Book Vol 1",
+    "short_name": "RB1",
+    "image": "RB1.webp",
+    "updated_at": null
+  },
+  {
+    "id": 4,
+    "title": "Real Book Vol 2",
+    "short_name": "RB2",
+    "image": "RB2.webp",
+    "updated_at": null
+  },
+  {
+    "id": 5,
+    "title": "Ultimate Fake Book (C)",
+    "short_name": "UFB",
+    "image": "UFB.webp",
+    "updated_at": null
+  },
+  {
+    "id": 7,
+    "title": "Classic Jazz Standards",
+    "short_name": "CJS",
+    "image": "CJS.webp",
+    "updated_at": null
+  },
+  {
+    "id": 8,
+    "title": "Frank Sinatra Songbook",
+    "short_name": "FRANK",
+    "image": "FRANK.jpeg",
+    "updated_at": null
+  },
+  {
+    "id": 9,
+    "title": "Real Chord Changes to 54 Songs",
+    "short_name": "RCC54",
+    "image": "RCC54.gif",
+    "updated_at": null
+  },
+  {
+    "id": 10,
+    "title": "Too Marvelous for Words",
+    "short_name": "MERCER",
+    "image": "MERCER.jpeg",
+    "updated_at": null
+  },
+  {
+    "id": 11,
+    "title": "Best of Nina Simone",
+    "short_name": "NINA",
+    "image": "NINA.jpeg",
+    "updated_at": null
+  },
+  {
+    "id": 12,
+    "title": "The Jazz Vocalists",
+    "short_name": "TJV",
+    "image": "TJV.jpeg",
+    "updated_at": null
+  },
+  {
+    "id": 13,
+    "title": "Illustrated Treasury of Disney Songs",
+    "short_name": "DISNEY",
+    "image": "DISNEY.jpeg",
+    "updated_at": null
+  },
+  {
+    "id": 14,
+    "title": "Gypsy Swing Mandolin",
+    "short_name": "GSW",
+    "image": "GSW.jpg",
+    "updated_at": null
+  },
+  {
+    "id": 15,
+    "title": "Daily Ukulele",
+    "short_name": "UKE1",
+    "image": "UKE1.jpeg",
+    "updated_at": null
+  },
+  {
+    "id": 16,
+    "title": "Giant Book of Standards",
+    "short_name": "GIANT",
+    "image": "GIANT.webp",
+    "updated_at": null
+  }
+]
