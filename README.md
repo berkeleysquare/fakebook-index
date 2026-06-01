@@ -2,6 +2,10 @@
 
 A searchable master index across multiple jazz and standards fakebooks (lead sheet collections). Scan the index pages once, search everywhere.
 
+## Demo
+
+[fakebooker.jkboxed.com](https://fakebooker.jkboxed.com/)
+
 ## How it works
 
 ```
